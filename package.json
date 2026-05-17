@@ -1,0 +1,13 @@
+{
+  "name": "@iyenteam/pi-spec-gate",
+  "version": "0.1.0",
+  "description": "op-pi extension: interactive spec refinement gate before agent execution",
+  "type": "module",
+  "main": "src/index.ts",
+  "keywords": ["op-pi", "pi-extension", "spec", "intent"],
+  "license": "MIT",
+  "pi-extension": {
+    "name": "spec-gate",
+    "description": "Interactive specification refinement — asks clarifying questions before the agent starts coding."
+  }
+}
